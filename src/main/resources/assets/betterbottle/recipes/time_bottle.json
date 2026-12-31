@@ -1,0 +1,4 @@
+{"type":"minecraft:crafting_shaped","pattern":["GGG","DCD","LBL"],
+"key":{"G":{"item":"minecraft:gold_ingot"},"D":{"item":"minecraft:diamond"},"C":{"item":"minecraft:clock"},
+"L":{"item":"minecraft:dye","data":4},"B":{"item":"minecraft:glass_bottle"}},
+"result":{"item":"betterbottle:time_bottle"}}

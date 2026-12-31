@@ -1,0 +1,21 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath group: 'net.minecraftforge.gradle', name: 'ForgeGradle', version: '3.+', changing: true
+    }
+}
+apply plugin: 'net.minecraftforge.gradle'
+apply plugin: 'java'
+version = '1.0'
+archivesBaseName = 'betterbottle'
+sourceCompatibility = targetCompatibility = '1.8'
+minecraft {
+    mappings channel: 'snapshot', version: '20171003-1.12'
+}
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+}
+jar.finalizedBy('reobfJar')
